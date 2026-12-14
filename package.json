@@ -1,6 +1,6 @@
 {
   "name": "dsh-question-recovery",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "module",
   "exports": {
     ".": "./lib/index.js",
@@ -50,10 +50,10 @@
   ],
   "description": "Explicit follow-up answers for interrupted DSH questions",
   "peerDependencies": {
-    "@deepseek-ai/dsh-api-remotes": ">=0.2.1-alpha.1 <0.3.0",
-    "@deepseek-ai/dsh-api-session-controller": ">=0.2.1-alpha.1 <0.3.0",
-    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.1-alpha.1 <0.3.0",
-    "@deepseek-ai/dsh-client-ui-session": ">=0.2.1-alpha.1 <0.3.0"
+    "@deepseek-ai/dsh-api-remotes": ">=0.2.1-alpha.1 <0.3.0 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": ">=0.2.1-alpha.1 <0.3.0 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.1-alpha.1 <0.3.0 || 0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-session": ">=0.2.1-alpha.1 <0.3.0 || 0.3.0-rc.2"
   },
   "icon": "./icon.svg"
 }
